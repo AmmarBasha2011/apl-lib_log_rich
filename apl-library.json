@@ -1,0 +1,20 @@
+{
+  "name": "lib_log_rich",
+  "package": "lib_log_rich",
+  "version": "1.0.0",
+  "title": "مكتبة lib_log_rich — مكتبة lib_log_rich للغة APL للغة APL",
+  "description": "مكتبة lib_log_rich للغة APL. كلمات عربية للغة APL تلف حزمة lib_log_rich.",
+  "entry": "lib_log_rich_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lib_log_rich"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lib_log_rich"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lib_log_rich"
+}
